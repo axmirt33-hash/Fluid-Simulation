@@ -41,3 +41,10 @@ The settings are at the top of `main.py`.
 ## Credit
 
 Based on Jos Stam's "Stable Fluids" method.
+
+## Screenshots
+![image_alt](https://github.com/axmirt33-hash/Fluid-Simulation/blob/a04bf8dcff7e287e8156d59b3a6a55135d56c362/screenshots/Screenshot%202026-12-31%20170325.png)
+![image_alt](https://github.com/axmirt33-hash/Fluid-Simulation/blob/a04bf8dcff7e287e8156d59b3a6a55135d56c362/screenshots/Screenshot%202026-12-31%20170334.png)
+![image_alt](https://github.com/axmirt33-hash/Fluid-Simulation/blob/a04bf8dcff7e287e8156d59b3a6a55135d56c362/screenshots/Screenshot%202026-12-31%20170340.png)
+![image_alt](https://github.com/axmirt33-hash/Fluid-Simulation/blob/a04bf8dcff7e287e8156d59b3a6a55135d56c362/screenshots/Screenshot%202026-12-31%20170351.png)
+
